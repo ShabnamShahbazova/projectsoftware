@@ -48,5 +48,5 @@ else:
     print("Python layihəmizə xoş gəlmisiniz!")
 
 print("salam qaqa")
-
+print("Salam necesen")
     # salam SowftwareVillage
