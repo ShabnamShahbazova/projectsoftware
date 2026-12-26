@@ -1,6 +1,6 @@
 import json
 
-
+#salam software
 def greet(name, city):
     print("Salam,", name)
     print("Şəhər:", city)
