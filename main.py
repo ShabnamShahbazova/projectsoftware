@@ -47,6 +47,6 @@ else:
     print("Məlumat student.json faylına əlavə olundu.")
     print("Python layihəmizə xoş gəlmisiniz!")
 
-    #print("salam qaqa")
+print("salam qaqa")
 
     # salam SowftwareVillage
